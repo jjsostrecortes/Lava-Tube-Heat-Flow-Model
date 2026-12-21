@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Lava Tube Heat Flow Model"
+type: software
+authors:
+  - family-names: Paladino
+    given-names: Tyler
+    affiliation: US Geological Survey
+    orcid: "https://orcid.org/0000-0002-5443-8046"
+  - family-names: Sostre-Cortes
+    given-names: Jelis
+    affiliation: Georgia Institute of Technology
+    orcid: "https://orcid.org/0009-0007-6255-1122"
+abstract: >-
+  1D explicit finite-difference model of heat conduction through a lava tube
+  roof on Earth or the Moon, driven by ERA5 solar flux and air temperature,
+  with radiative and convective surface losses and a two-layer
+  regolith/basalt column for the Moon.
+keywords:
+  - lava tubes
+  - heat flow
+  - thermal modeling
+  - Moon
+  - ERA5
+version: 1.0.1
+date-released: "2026-12-21"
+repository-code: "https://github.com/jjsostrecortes/Lava-Tube-Heat-Flow-Model"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25498170
+    description: Archived release on Zenodo
